@@ -2,7 +2,9 @@
 
 Công cụ chụp màn hình và đánh dấu ảnh để làm tài liệu hướng dẫn. Dành cho Windows 10/11, không cần cài đặt.
 
-Tải mã nguồn về, chạy `build.bat` một lần để tạo `ChupHuongDan.exe` (dùng trình biên dịch có sẵn trong Windows), rồi mở file đó.
+**[Tải ChupHuongDan.exe](https://github.com/dvdung90-svg/chup-huong-dan/releases/latest/download/ChupHuongDan.exe)**, đặt vào một thư mục riêng rồi mở. Công cụ ghi `settings.ini` cạnh file exe.
+
+File chưa có chữ ký số nên Windows có thể hiện cảnh báo SmartScreen ở lần mở đầu. Nếu muốn tự kiểm chứng, tải mã nguồn về và chạy `build.bat` để tự tạo file exe bằng trình biên dịch có sẵn trong Windows.
 
 ## Chụp
 
