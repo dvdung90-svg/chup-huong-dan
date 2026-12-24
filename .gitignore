@@ -1,0 +1,4 @@
+# File tạo ra khi biên dịch
+*.exe
+# Cài đặt riêng của từng máy
+settings.ini
